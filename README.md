@@ -2,9 +2,9 @@
 
 Estudante de **Análise e Desenvolvimento de Sistemas** no Centro Universitário **Unifacisa** (Campina Grande, PB), com foco em **Desenvolvimento Backend com Java e Spring Boot**.
 
-Tenho construído projetos práticos aplicando arquitetura em camadas, APIs REST, modelagem relacional com SQL/JPA, testes automatizados, autenticação JWT e containerização com Docker — além de explorar aplicações práticas de **IA com RAG**.
+Tenho construído projetos práticos aplicando arquitetura em camadas, APIs REST, modelagem relacional com SQL/JPA, testes automatizados, autenticação JWT e containerização com Docker, além de explorar aplicações práticas de **IA com RAG**.
 
-🎯 **Buscando:** oportunidade de **Estágio em Desenvolvimento Backend (Java / Spring Boot)** ou **Full-Stack**.
+🎯 **Buscando:** oportunidade em **Desenvolvimento Backend (Java / Spring Boot)** ou **Full-Stack**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josels-neto)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:luizsegundo1999@gmail.com)
